@@ -1,0 +1,28 @@
+form {
+  display: flex;
+  justify-content: center;
+  width: 50%;
+  margin: auto;
+  color: black;
+}
+
+.form-nom-email {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+.form-column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+  min-width: 150px;
+}
+
+.form-message {
+  flex-basis: 100%;
+}
+

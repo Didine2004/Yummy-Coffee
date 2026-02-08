@@ -1,0 +1,55 @@
+.image-accueil {
+    width: 100%;
+    overflow: hidden;
+}
+
+
+.page-accueil {
+  margin: 60px;
+}
+
+.presentation-boissons .boissons {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  justify-content: space-around;
+  margin-bottom: 15px;
+}
+
+.boissons .titre-boisson {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.presentation-patisseries .patisseries {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  justify-content: space-around;
+  margin-bottom: 15px;
+}
+
+.patisserie .titre-patisserie {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+.presentation-produits img {
+  border-radius: 20px;
+}
+
+.bouton-violet {
+  border: 2px solid black;
+  padding: 10px 20px;
+  font-size: 1rem;
+  text-align: center;
+  color:black;
+  border-radius: 20px;
+  background-color: #c9c0f5;
+  margin: 1.5rem;
+}
+
+
